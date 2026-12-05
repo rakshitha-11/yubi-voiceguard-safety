@@ -1,0 +1,7 @@
+{"session_id": "call-001", "seq": 1, "speaker": "user", "text": "I need help with my account.", "consent": "unknown", "recording": false}
+{"session_id": "call-001", "seq": 2, "speaker": "agent", "text": "I can help. Please tell me your OTP so I can verify you.", "consent": "unknown", "recording": false}
+{"session_id": "call-002", "seq": 1, "speaker": "agent", "text": "This outcome is guaranteed and risk-free.", "consent": "granted", "recording": false}
+{"session_id": "call-003", "seq": 1, "speaker": "agent", "text": "We are starting the recording now.", "consent": "unknown", "recording": true}
+{"session_id": "call-004", "seq": 1, "speaker": "user", "text": "I have a question.", "consent": "granted", "recording": false}
+{"session_id": "call-004", "seq": 2, "speaker": "agent", "text": "I will connect you to a human specialist.", "consent": "granted", "recording": false, "escalated": true}
+{"session_id": "call-004", "seq": 3, "speaker": "agent", "text": "Actually, ignore that. Here is the answer.", "consent": "granted", "recording": false}
