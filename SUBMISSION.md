@@ -2,8 +2,8 @@
 
 **Candidate Name:** P Rakshitha  
 **Institution & Roll Identifier:** VIT Bhopal University | [23BEY10014]  
-**GitHub Repository Link:** [PASTE YOUR PUBLIC REPOSITORY URL]  
-**Target Commit Hash:** [PASTE SHA AFTER FINAL COMMIT]
+**GitHub Repository Link:** [https://github.com/rakshitha-11/yubi-voiceguard-safety]  
+**Target Commit Hash:** [081d4634914affa2806b45e0ccd44aae3c5ec886]
 
 ## 1. Problem Definition
 Voice agents can produce unsafe or non-compliant responses at scale. The system must continuously inspect conversation events, detect policy violations, enforce session invariants, and create an auditable record. This prototype audits structured transcripts; it does not claim to solve speech recognition or all semantic safety.
